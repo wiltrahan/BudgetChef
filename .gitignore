@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# JetBrains / IntelliJ
+.idea/
+*.iml
+
+# Kotlin / Gradle
+.gradle/
+.kotlin/
+**/build/
+!**/src/**/build/
+
+# Logs
+*.log
+
+# iOS / Xcode user-local and build artifacts
+DerivedData/
+**/xcuserdata/
+*.xcuserstate
